@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Banking = () => {
+function Footer() {
   return (
     <div>
-      Banking
+      Footer
     </div>
   )
 }
 
-export default Banking
+export default Footer

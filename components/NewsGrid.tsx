@@ -1,11 +1,11 @@
 import React from 'react'
 
-const Article = () => {
+function NewsGrid() {
   return (
     <div>
-      Article
+      NewsGrid
     </div>
   )
 }
 
-export default Article
+export default NewsGrid

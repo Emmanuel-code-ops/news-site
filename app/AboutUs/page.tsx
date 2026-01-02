@@ -1,11 +1,12 @@
 import React from 'react'
 
-const Markets = () => {
+const page = () => {
   return (
     <div>
-      Markets
+      about us
+      
     </div>
   )
 }
 
-export default Markets
+export default page
